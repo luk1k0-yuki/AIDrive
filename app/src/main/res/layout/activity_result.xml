@@ -1,0 +1,47 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    android:background="#292727">
+
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Результат проверки"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="20dp"/>
+
+    <ImageView
+        android:id="@+id/imgResult"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_marginBottom="20dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/preview_bg"/>
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ожидание ответа ИИ..."
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#CCCCCC"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnSimulate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Симулировать ответ"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:backgroundTint="#00B761"/>
+</LinearLayout>
+
